@@ -21,6 +21,8 @@ from app.core.middleware import RequestContextMiddleware, SecurityHeadersMiddlew
 from app.db.session import dispose_engine
 from app.services.admin_bootstrap import bootstrap_admin_from_env
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("app")
 
 

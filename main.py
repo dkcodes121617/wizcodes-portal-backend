@@ -16,6 +16,8 @@ import uvicorn
 
 from app.core.config import Settings, get_settings
 
+import utils.transport
+import utils.session
 APP_PATH = "app.main:app"
 
 
